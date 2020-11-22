@@ -44,6 +44,8 @@ python main.py apamix \
 
 ### Merge multiple results from scRNAseq
 
+if you hava multiple datasets, then run this.
+
 ```shell
 
 python script/group_pa.py \

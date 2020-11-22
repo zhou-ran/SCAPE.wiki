@@ -31,31 +31,5 @@ python main.py prepare \
 
 ### Process datasets
 
-There is a snakemake-based [workflow](https://github.com/zhou-ran/workflows/tree/master/DropSeq_processing).
+There is a snakemake-based [workflow](https://github.com/zhou-ran/workflows/tree/master/DropSeq_processing) for processing the microwell-seq datasets.
 
-### Running SCAPE
-
-The output file was pasite.csv.gz.
-
-```shell
-
-python main.py apamix \
---bed GRCm38_utr.bed \
---bam pbmc_1k_v3_possorted_genome_bam.bam \
---out pbmc1k/ \
---cores 12 \
---cb barcodes.tsv.gz
-
-```
-
-
-### Merge multiple results from scRNAseq
-
-```shell
-
-python script/group_pa.py \
-pbmc1k_1/pasite.txt,pbmc1k_2/pasite.txt \
-pbmc1k_1,pbmc1k_2 \
-collapse_pa.txt
-
-```

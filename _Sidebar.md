@@ -4,8 +4,8 @@
     * [1. Single-end datasets](https://github.com/zhou-ran/SCAPE/wiki/se_data)
     * [2. Pair-end datasets](https://github.com/zhou-ran/SCAPE/wiki/pe_data)
 
-<!-- * [Analysis APA in R](https://github.com/zhou-ran/SCAPE/wiki)
-    * [Microwell-seq-datasets](https://github.com/zhou-ran/SCAPE/wiki/se_data.md) -->
+* [Analysis APA in R](https://github.com/zhou-ran/SCAPE/wiki)
+    * [Brain and bone marrow](https://github.com/zhou-ran/SCAPE/wiki/se_data.md)
 
 <!-- ## Migration Guide
 
