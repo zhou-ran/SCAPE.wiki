@@ -1,11 +1,10 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Getting Started with SCAPE](https://github.com/zhou-ran/SCAPE/wiki)
+    * [1. Single-end datasets](https://github.com/zhou-ran/SCAPE/wiki/se_data.md)
+    * [2. Pair-end datasets](https://github.com/zhou-ran/SCAPE/wiki/pe_data)
 
-## Migration Guide
+<!-- ## Migration Guide
 
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
@@ -19,4 +18,4 @@
 
 ## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md) -->
