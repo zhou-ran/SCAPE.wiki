@@ -1,3 +1,6 @@
+# Run SCAPE on single-end scRNAseq datasets (10X genomics)
+
+
 ## Inferring pA sites for R2-only datasets
 
 
