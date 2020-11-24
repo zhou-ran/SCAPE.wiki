@@ -51,8 +51,20 @@ if you hava multiple datasets, then run this.
 ```shell
 
 python script/group_pa.py \
-pbmc1k_1/pasite.csv.gz,pbmc1k_2/pasite.csv.gz \
-pbmc1k_1,pbmc1k_2 \
-collapse_pa.txt
+--files pbmc1k_1/pasite.csv.gz,pbmc1k_2/pasite.csv.gz \
+--labels pbmc1k_1,pbmc1k_2 \
+--outfile collapse_pa.tsv.gz
+
+```
+
+Or if you want to re-group your pA sites by different threshold.
+
+```shell
+
+python script/group_pa.py \
+--files pbmc1k_1/pasite.csv.gz \
+--labels pbmc1k_1 \
+--outfile collapse_pa.tsv.gz \
+--group_threshold 200
 
 ```

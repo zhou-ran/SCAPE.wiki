@@ -5,7 +5,7 @@
     * [2. Pair-end datasets](https://github.com/zhou-ran/SCAPE/wiki/Run-SCAPE-on-pair-end-scRNAseq-datasets-(Microwell-seq))
 
 * [Analysis APA in R](https://github.com/zhou-ran/SCAPE/wiki)
-    * [Brain and bone marrow](https://github.com/zhou-ran/SCAPE/wiki/se_data.md)
+    * [Brain and bone marrow](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial.md)
 
 <!-- ## Migration Guide
 
