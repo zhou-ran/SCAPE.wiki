@@ -1,8 +1,7 @@
 ## Getting Started
 
 * [Getting Started with SCAPE](https://github.com/zhou-ran/SCAPE/wiki)
-    * [1. Single-end datasets](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
-    * [2. Pair-end datasets](https://github.com/zhou-ran/SCAPE/wiki/Run-SCAPE-on-pair-end-scRNAseq-datasets-(Microwell-seq))
+    * [Tutorial](Run-SCAPE-on-single-end-scRNAseq-datasets-(10X-genomics))
 
 * [Analysis APA in R](https://github.com/zhou-ran/SCAPE/wiki)
     * [Brain and bone marrow](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial.md)

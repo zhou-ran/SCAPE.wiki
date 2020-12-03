@@ -108,7 +108,6 @@ OUTPUT=sample_BC_dT_UMI.bam
 
 5. Alignment
 
-All commands were stored in `rule/alignment/alignment.rule`
 
 ```shell
 
@@ -146,7 +145,6 @@ samtools index sample.bam
 
 6. Run SCAPE
 
-All commands were stored in `rule/apa/scape.rule`
 
 ```shell
 
