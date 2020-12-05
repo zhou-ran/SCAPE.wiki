@@ -5,6 +5,7 @@
 
 * [Analysis APA in R](https://github.com/zhou-ran/SCAPE/wiki)
     * [Brain and bone marrow](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/Tutorial.md)
+    * [mouse HSC](https://github.com/zhou-ran/SCAPE/blob/main/tutorial/HSC_tutorial.md)
 
 <!-- ## Migration Guide
 

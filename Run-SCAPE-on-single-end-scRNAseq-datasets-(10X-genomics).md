@@ -1,6 +1,6 @@
 
 
-## Inferring pA sites for R2-only datasets
+## 1. Inferring pA sites for R2-only datasets
 
 
 ### Downloading datasets
@@ -70,7 +70,7 @@ python script/group_pa.py \
 ```
 
 
-## Inferring pA sites for pair-end datasets
+## 2. Inferring pA sites for pair-end datasets
 
 In this tutorial, we used the datasets from Microwell-seq.
 
